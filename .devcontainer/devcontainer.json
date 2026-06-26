@@ -1,0 +1,17 @@
+{
+  "forwardPorts": [4001, 4002, 4003, 4004, 4005, 4006, 4007, 4008, 4009, 4010, 4011],
+  "portsAttributes": {
+    "4001": { "visibility": "public", "label": "Roads Department" },
+    "4002": { "visibility": "public", "label": "Water Supply" },
+    "4003": { "visibility": "public", "label": "Sanitation" },
+    "4004": { "visibility": "public", "label": "Street Lighting" },
+    "4005": { "visibility": "public", "label": "Drainage" },
+    "4006": { "visibility": "public", "label": "Public Safety" },
+    "4007": { "visibility": "public", "label": "Parks" },
+    "4008": { "visibility": "public", "label": "Pollution Control" },
+    "4009": { "visibility": "public", "label": "Revenue" },
+    "4010": { "visibility": "public", "label": "Animal Control" },
+    "4011": { "visibility": "public", "label": "General Grievance" }
+  },
+  "postStartCommand": "gh codespace ports visibility 4001:public 4002:public 4003:public 4004:public 4005:public 4006:public 4007:public 4008:public 4009:public 4010:public 4011:public -c $CODESPACE_NAME 2>/dev/null || true"
+}
